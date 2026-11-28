@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TKM Bakery & Restaurant | Fresh bread, cakes and pastries</title>
+<meta name="description" content="TKM Bakery: freshly baked bread, cakes, meat pies, event catering and rentals. Order on WhatsApp.">
+<meta name="theme-color" content="#2a140d">
+<meta property="og:title" content="TKM Bakery & Restaurant">
+<meta property="og:description" content="Freshly baked bread, cakes, meat pies and more. Order on WhatsApp.">
+<meta property="og:image" content="TKM.jpg">
+<link rel="icon" href="TKM.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="TKM.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"TKM Bakery","telephone":"+2348027432880","email":"TKMbakery@gmail.com","image":"TKM.jpg",
+ "address":[{"@type":"PostalAddress","streetAddress":"Cz3 Nzarwa Street, Durumi New Extension, Gonigora, Chikun LGA","addressRegion":"Kaduna","addressCountry":"NG"},
+ {"@type":"PostalAddress","streetAddress":"Oniyarin Road, by Redeemed Church, opposite A3 Supermarket, Orimerunmu, Mowe","addressRegion":"Ogun","addressCountry":"NG"}]}
+</script>
+</head>
+<body>
+<a href="#top" class="skip">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="brand"><img src="TKM.jpg" alt="TKM Bakery logo"><span>TKM Bakery</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="links">
+    <a href="#about">About</a><a href="#menu">Menu</a><a href="#services">Services</a><a href="#drinks">Drinks</a><a href="#request">Contact</a><a href="#visit">Visit</a>
+    <button class="cart-btn" id="cartOpen">Order <b id="cartCount">0</b></button>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-inner">
+    <img src="TKM.jpg" class="hero-logo tilt" alt="TKM Bakery">
+    <h1>Baked fresh,<br>every single morning.</h1>
+    <p>Bread, cakes, meat pies and pastries from TKM Bakery, made with good ingredients and finished by hand.</p>
+    <div class="hero-cta">
+      <a href="#menu" class="btn">See the menu</a>
+      <a href="#request" class="btn ghost">Request a cake or event</a>
+    </div>
+  </div>
+  <a href="#ring" class="scroll-hint" aria-label="Scroll down">Scroll</a>
+</section>
+
+<section class="marquee" aria-hidden="true"><div><span>Fresh bread</span><span>Birthday cakes</span><span>Meat pies</span><span>Custom orders</span><span>Event catering</span><span>Rentals</span><span>Fresh bread</span><span>Birthday cakes</span><span>Meat pies</span><span>Custom orders</span><span>Event catering</span><span>Rentals</span></div></section>
+
+<section class="ring-wrap" id="ring">
+  <div class="ring-sticky">
+    <h2>Scroll to spin the display</h2>
+    <div class="ring" id="ringEl">
+      <figure style="--i:0"><img src="CHOCO.png" alt="Chocolate cake"><figcaption>Chocolate Cake</figcaption></figure>
+      <figure style="--i:1"><img src="BREAD.png" alt="Fresh bread"><figcaption>Fresh Bread</figcaption></figure>
+      <figure style="--i:2"><img src="FISH.png" alt="Meat pie"><figcaption>Meat Pie</figcaption></figure>
+      <figure style="--i:3"><img src="CAKE.png" alt="Vanilla cake"><figcaption>Vanilla Cake</figcaption></figure>
+      <figure style="--i:4"><img src="SA.png" alt="Sardine bread"><figcaption>Sardine Bread</figcaption></figure>
+      <figure style="--i:5"><img src="CUPCAKE.png" alt="Cupcakes"><figcaption>Cupcakes</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-img r3d"><img src="hop.jpg" alt="TKM Bakery display shelves full of fresh bread"></div>
+  <div class="about-text r3d">
+    <h2>Eat, love and enjoy.</h2>
+    <p><b>TKM Bakery</b> is a modern bakery for freshly baked bread, cakes, pastries and other treats. Step in and the smell of warm bread greets you at the door.</p>
+    <p>Beyond the counter we decorate birthday cakes, cater events and take custom cake orders for your special occasions. Our goal is tasty, affordable, high quality baking that makes people happy.</p>
+    <p>Inside, there is comfortable seating where you can enjoy your meal, and a friendly team that makes you feel valued.</p>
+    <div class="stats">
+      <div><strong data-n="6">0</strong><span>Signature bakes</span></div>
+      <div><strong data-n="6">0</strong><span>Days open a week</span></div>
+      <div><strong data-n="12">0</strong><span>Hours open daily</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="head r3d"><h2>Our menu</h2><p>Add what you like, then send your order to us on WhatsApp.</p></div>
+  <div class="filters r3d" id="filters" role="group" aria-label="Filter menu">
+    <button class="on" data-f="all">All</button><button data-f="bread">Bread</button><button data-f="cake">Cakes</button><button data-f="pastry">Pastries</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="shelf" id="shelf">
+  <div class="shelf-img r3d"><img src="hop.jpg" alt="TKM Bakery flyer showing sardine, butter, double delight and coconut bread" loading="lazy"></div>
+  <div class="r3d">
+    <h2>More breads on the shelf</h2>
+    <p>Besides our signature bakes, ask for these loaves at the counter:</p>
+    <ul class="chips">
+      <li>Sardine bread</li><li>Butter bread</li><li>Double delight bread</li><li>Coconut bread</li>
+    </ul>
+    <p>Want a loaf set aside for you? Message us and we will keep it ready.</p>
+    <a class="btn" href="#request">Ask about a loaf</a>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="head r3d"><h2>What else we do</h2><p>Pick a service and tell us about your plans. We reply on WhatsApp.</p></div>
+  <div class="svc-grid">
+    <article class="svc r3d">
+      <div class="ico" aria-hidden="true">🎂</div>
+      <h3>Bake a cake</h3>
+      <p>Birthday, wedding and custom cakes, baked and decorated to your design.</p>
+      <button class="btn" data-service="Bake a cake">Request a cake</button>
+    </article>
+    <article class="svc r3d">
+      <div class="ico" aria-hidden="true">🍽️</div>
+      <h3>Event catering</h3>
+      <p>Food and bakes for parties, weddings, naming ceremonies and office events.</p>
+      <button class="btn" data-service="Event catering">Book catering</button>
+    </article>
+    <article class="svc r3d">
+      <div class="ico" aria-hidden="true">🪑</div>
+      <h3>Rental services</h3>
+      <p>Planning an event? Tell us what you need and the date, and we will confirm what is available.</p>
+      <button class="btn" data-service="Rental services">Ask about rentals</button>
+    </article>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="head r3d"><h2>How we bake</h2><p>From the mixing bowl to your table, in four steps.</p></div>
+  <ol class="steps">
+    <li class="r3d"><span>1</span><h3>Select ingredients</h3><p>We choose high-quality, fresh ingredients for the perfect taste.</p></li>
+    <li class="r3d"><span>2</span><h3>Prepare and bake</h3><p>Our bakers carefully mix, prepare and bake every product with passion.</p></li>
+    <li class="r3d"><span>3</span><h3>Decorate</h3><p>Each cake and pastry is finished with attention to detail.</p></li>
+    <li class="r3d"><span>4</span><h3>Serve fresh</h3><p>Warm from the oven and ready to bring joy to you.</p></li>
+  </ol>
+</section>
+
+<section class="drinks" id="drinks">
+  <div class="r3d">
+    <h2>Something to sip</h2>
+    <p>Pair your bake with a cold drink.</p>
+    <ul>
+      <li>Tiger nut</li><li>Cold pressed juice (pineapple, watermelon, orange and more)</li><li>Yogofura</li><li>Parfait</li>
+    </ul>
+    <p class="nafdac">NAFDAC No: KD/0082B/CKL</p>
+  </div>
+  <img src="download.jpg" alt="Warm pastries and spices" class="r3d" loading="lazy">
+</section>
+
+<section class="request" id="request">
+  <div class="req-wrap">
+    <div class="req-intro r3d">
+      <h2>Tell us what you need</h2>
+      <p>Write your message below and choose a service. When you press send, WhatsApp opens with everything filled in, ready to go to us.</p>
+      <ul class="req-points">
+        <li>Cakes: say the flavour, size and date.</li>
+        <li>Catering: say the event, number of guests and place.</li>
+        <li>Rentals: say what you need and for which dates.</li>
+      </ul>
+    </div>
+    <form class="req-form r3d" id="reqForm" novalidate>
+      <label>Your name
+        <input id="fName" name="name" type="text" autocomplete="name" maxlength="60" required>
+      </label>
+      <label>Service
+        <select id="fService" name="service" required>
+          <option value="">Choose a service</option>
+          <option>Bake a cake</option>
+          <option>Event catering</option>
+          <option>Rental services</option>
+        </select>
+      </label>
+      <label>Date needed <small>(optional)</small>
+        <input id="fDate" name="date" type="date">
+      </label>
+      <label class="full">Your message
+        <textarea id="fMsg" name="message" rows="5" maxlength="800" required></textarea>
+        <small id="fCount">0 / 800</small>
+      </label>
+      <p class="err" id="fErr" role="alert"></p>
+      <button class="btn wa full" type="submit">Send on WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="card r3d">
+    <h2>Visit us</h2>
+    <p><b>Kaduna</b><br>Cz3 Nzarwa Street, Durumi New Extension, Gonigora, Chikun LGA, Kaduna.</p>
+    <p><b>Ogun State</b><br>Oniyarin Road, by Redeemed Church, opposite A3 Supermarket, Orimerunmu, Mowe.</p>
+    <p><b>Hours</b><br>Monday to Saturday, 8:00 AM to 8:00 PM</p>
+    <p><b>Phone</b><br><a href="tel:+2348027432880">+234 802 743 2880</a></p>
+    <a class="btn" href="https://map.app.goo.gl/X3pakcwTV39TUcxx8?g_st=ac" target="_blank" rel="noopener">Get directions</a>
+  </div>
+  <div class="card dark r3d" id="contacts">
+    <h2>Say hello</h2>
+    <p>Have a quick question? Message us and we will reply as soon as we can.</p>
+    <a class="btn wa" id="waDirect" target="_blank" rel="noopener" href="#">Chat on WhatsApp</a>
+    <p><a href="mailto:TKMbakery@gmail.com">TKMbakery@gmail.com</a></p>
+    <p class="social"><a href="#">Facebook</a><a href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok</a><a href="#">Instagram</a><a href="https://www.twitter.com" target="_blank" rel="noopener">Twitter</a></p>
+  </div>
+</section>
+</main>
+
+<footer><img src="TKM.jpg" alt=""><p>&copy; 2026 TKM Bakery. All rights reserved.</p></footer>
+
+<a class="wa-float" id="waFloat" target="_blank" rel="noopener" href="#" aria-label="Chat with TKM Bakery on WhatsApp">
+  <svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true"><path fill="#fff" d="M4 5h24v17H15l-7 6v-6H4z"/></svg><span>Chat with us</span>
+</a>
+
+<aside class="drawer" id="drawer" aria-label="Your order" aria-hidden="true" inert>
+  <div class="d-head"><h2>Your order</h2><button id="cartClose" aria-label="Close order">&times;</button></div>
+  <ul id="cartList"></ul>
+  <p class="empty" id="cartEmpty">Nothing yet. Add something from the menu.</p>
+  <div class="d-foot"><div class="total"><span>Total</span><b id="cartTotal">₦0</b></div><a class="btn wa" id="checkout" target="_blank" rel="noopener" href="#">Send order on WhatsApp</a></div>
+</aside>
+<div class="scrim" id="scrim"></div>
+<div class="toast" id="toast" role="status"></div>
+<a href="#top" class="totop" id="totop" aria-label="Back to top">&uarr;</a>
+
+<script src="TKM.js"></script>
+</body>
+</html>
