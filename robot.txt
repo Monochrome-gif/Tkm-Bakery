@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tkm-bakery.onrender.com/sitemap.xml
